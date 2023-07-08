@@ -1,6 +1,7 @@
 # Perguntas e respostas
 **1. Quais são as principais funcionalidades que o frontend da aplicação de doação de agasalho com geolocalização deve ter?**
    - O frontend deve permitir que os usuários cadastrem-se como doadores, visualizem os pontos de coleta próximos com base em sua localização, obtenham detalhes sobre os tipos de agasalho necessários em cada ponto de coleta, e realizem o agendamento ou a confirmação da doação.
+
 **2. Como devemos integrar a API de geolocalização ao frontend para exibir a localização dos doadores e pontos de coleta?**
    - Podemos utilizar a API de geolocalização selecionada (por exemplo, Google Maps API) para obter as coordenadas geográficas dos doadores e pontos de coleta, e depois renderizar esses dados em um mapa interativo no frontend.
 **3. Existe algum requisito de design ou estilo visual específico para a interface do usuário?**
